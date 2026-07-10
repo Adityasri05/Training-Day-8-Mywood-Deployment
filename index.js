@@ -1,4 +1,4 @@
-// server.js — the smallest Express server
+// index.js — the smallest Express server
 // npm init -y
 // npm install express
 // npm install dotenv
